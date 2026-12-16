@@ -1,5 +1,5 @@
 apiVersion: v2
-name: invenio
+name: library-invenio
 appVersion: 12.0.10
 description: Turn-key research data management platform.
 home: https://inveniosoftware.org/
@@ -11,25 +11,8 @@ keywords:
   - institutional-repository
   - multimedia-library
   - multimedia-repository
-type: application
+type: library
 version: 0.16.0
 maintainers:
   - name: CERN
     email: info@inveniosoftware.org
-dependencies:
-  - name: opensearch
-    condition: opensearch.enabled
-    repository: "oci://registry-1.docker.io/bitnamicharts"
-    version: "1.4.0"
-  - name: postgresql
-    condition: postgresql.enabled
-    repository: "oci://registry-1.docker.io/bitnamicharts"
-    version: "14.3.3"
-  - name: rabbitmq
-    condition: rabbitmq.enabled
-    repository: "oci://registry-1.docker.io/bitnamicharts"
-    version: "12.9.3"
-  - name: redis
-    condition: redis.enabled
-    repository: "oci://registry-1.docker.io/bitnamicharts"
-    version: "18.12.0"
