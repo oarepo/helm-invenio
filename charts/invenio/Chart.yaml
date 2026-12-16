@@ -1,5 +1,5 @@
 apiVersion: v2
-name: invenio
+name: library-invenio 
 appVersion: 12.0.10
 description: Turn-key research data management platform.
 home: https://inveniosoftware.org/
@@ -11,7 +11,7 @@ keywords:
   - institutional-repository
   - multimedia-library
   - multimedia-repository
-type: application
+type: library
 version: 0.16.0
 maintainers:
   - name: CERN
